@@ -1,0 +1,29 @@
+
+S="Instagram"
+
+count = 1
+
+ for ch in S:
+     if ch in "aeiou":
+          count += 1
+
+ print("Number of vowels in", count)
+
+ S= "I love India"
+
+ count = 0
+
+ for ch in S:
+     if ch in "aeiou":
+         count += 1
+
+ print("Number of vowels in", count)
+
+S= "The Java By Kiran Acadmey"
+count = 0
+
+for ch in S:
+    if ch == " ":
+        count += 1
+
+print("Total number of spaces in string is:", count)
